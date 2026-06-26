@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">RS485</string>
+    <string name="pos_serial_col">Serial Control</string>
+    <string name="pos_rs232">RS232: </string>
+    <string name="pos_rs485">RS485: </string>
+    <string name="pos_baud">Baud: </string>
+    <string name="pos_rs232_send">RS232 Send</string>
+    <string name="pos_rs232_recv">RS232 Recv: </string>
+    <string name="pos_rs485_send">RS485 Send</string>
+    <string name="pos_rs485_recv">RS485 Recv: </string>
+    <string name="pos_rs485_drct">RS485 Direction: </string>
+    <string name="pos_rs485_switch">RS485 Switch</string>
+    <string name="fail_test">Fail</string>
+    <string name="pos_recvmode">Recv Mode</string>
+    <string name="pos_sendmode">Send Mode</string>
+</resources>
